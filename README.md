@@ -1,0 +1,2 @@
+# amanda
+laporan tugas akhir
